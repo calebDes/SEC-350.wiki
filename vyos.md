@@ -1,0 +1,3 @@
+configuring Vyos:
+* first input configure, then the command, then commit, then save, then exit
+* commands used in the lab: set system host-name fw1-yourname, set interfaces ethernet eth0 description SEC350-WAN, set interfaces ethernet ethX address IPADDRESS/MASK, set protocol static route 0.0.0.0/0 next hop ipaddress,set nat source rule 10 description "NAT FROM DMZ to WAN", set nat source rule 10 outbound-interface eth0, set nat source rule 10 source address 172.16.50.0/29, set nat source rule 10 translation address masquerade, set service dns forwarding listen-address ipadd, set service dns forwarding allow-from networkadd, set service dns forwarding system

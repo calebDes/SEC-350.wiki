@@ -7,3 +7,9 @@ Welcome to the SEC-350 wiki!
 * [[syslog]]
 
 ***
+* [[lab 2.1]]
+
+***
+* [[lab 2.2]]
+
+***

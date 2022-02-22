@@ -16,3 +16,9 @@ Welcome to the SEC-350 wiki!
 * [[lab 3.1]]
 
 ***
+* [[lab 3.2]]
+
+***
+* [[lab 4.2]]
+
+***
